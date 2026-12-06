@@ -1,10 +1,10 @@
 {
-    "version": "0.3.3",
+    "version": "0.4.0",
     "description": "Cross-platform desktop GUI for ipatool — search the App Store, browse versions, download .ipa/.pkg with a resumable queue.",
     "homepage": "https://github.com/a23bc/ipatool-gui",
     "license": "MIT",
-    "url": "https://github.com/a23bc/ipatool-gui/releases/download/v0.3.3/ipatool-gui-0.3.3-win-x64-portable.zip",
-    "hash": "7a37cbdb058cac006d3abf0d816cbf35a6b28c15e5f402a1cc4c02810c3d2058",
+    "url": "https://github.com/a23bc/ipatool-gui/releases/download/v0.4.0/ipatool-gui-0.4.0-win-x64-portable.zip",
+    "hash": "5837cd6cb42ccdc259bb18e5ee8e2f9a98fe7737c400002bf97a0fa7c7e6bb46",
     "bin": [
         [
             "IPATool GUI.exe",
