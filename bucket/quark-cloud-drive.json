@@ -1,10 +1,10 @@
 {
-    "version": "7.6.0.834",
+    "version": "7.6.2.836",
     "description": "夸克网盘 电脑高效拍档 一键存爽快看",
     "homepage": "https://pan.quark.cn/",
     "license": "Proprietary",
-    "url": "https://umcdn.quark.cn/download/37211/quarkclouddrivepc/pckk@product_guanwang/QuarkCloudDrivePC_V7.6.0.834_pc_pf30001_(zh-cn)_release_(Build3327304-1000-x64).exe",
-    "hash": "b249aa202a5bb97cf93bad3b781493d264a14efdb170379abfe0c462e76e0b80",
+    "url": "https://umcdn.quark.cn/download/37211/quarkclouddrivepc/pckk@product_guanwang/QuarkCloudDrivePC_V7.6.2.836_pc_pf30001_(zh-cn)_release_(Build3333435-1000-x64).exe",
+    "hash": "d426f22033c8de1197ef88242b2ab30cf259c7b1b3239dad7aa3cbbcc0df1871",
     "innosetup": true,
     "installer": {
         "script": [
