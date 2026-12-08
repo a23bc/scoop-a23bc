@@ -1,10 +1,10 @@
 {
-    "version": "0.6.2",
+    "version": "0.6.6",
     "description": "Qoder Desktop - an agent workbench for human and AI software teams",
     "homepage": "https://qoder.com/download",
     "license": "Proprietary",
-    "url": "https://download.qoder.com/qoder-app/releases/0.6.2/Qoder-win-x64-user.exe",
-    "hash": "1723ef2c61d76094ab97bc5b241b3ca53e41a5f76d33951718ee2c35407cf1e4",
+    "url": "https://download.qoder.com/qoder-app/releases/0.6.6/Qoder-win-x64-user.exe",
+    "hash": "09a404816692ef530118db1bf8db77fb18b57e4cb7fd76db4ef57b7c4a5399c4",
     "pre_install": [
         "# 1. 解压外层 NSIS 安装包",
         "$installer = Get-ChildItem $dir -Filter '*.exe' | Select-Object -First 1",
