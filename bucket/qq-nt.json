@@ -1,5 +1,5 @@
 {
-    "version": "9.9.38.261202",
+    "version": "9.9.38.261207",
     "description": "An instant messaging software service developed by Tencent",
     "homepage": "https://im.qq.com/pcqq/index.shtml",
     "license": {
@@ -8,16 +8,16 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://qqdl.gtimg.cn/qqfile/qqntv2/9.9.38/release/8742bdc3/QQ_9.9.38_261202_x64_01.exe#/dl.7z",
-            "hash": "210da461038eed54d757084d74cc9bee4a2f04ca4fbecab91d332b0b3b627e45"
+            "url": "https://qqdl.gtimg.cn/qqfile/qqntv2/9.9.38/release/35c0ae46/QQ_9.9.38_261207_x64_01.exe#/dl.7z",
+            "hash": "5696a689401cfd722d9e2e6008e887e19c26b95420b198c06b7d982f57c279d7"
         },
         "32bit": {
-            "url": "https://qqdl.gtimg.cn/qqfile/qqntv2/9.9.38/release/8742bdc3/QQ_9.9.38_261202_x86_01.exe#/dl.7z",
-            "hash": "72d7aaac87bf143e57df40dd050353c6d94cba06172e789e88ce3938c63b1e60"
+            "url": "https://qqdl.gtimg.cn/qqfile/qqntv2/9.9.38/release/35c0ae46/QQ_9.9.38_261207_x86_01.exe#/dl.7z",
+            "hash": "55aeb4a7d89c73f6fd4e451b3268f6569f7f4d97ffcf1120022ca074683d333c"
         },
         "arm64": {
-            "url": "https://qqdl.gtimg.cn/qqfile/qqntv2/9.9.38/release/8742bdc3/QQ_9.9.38_261202_arm64_01.exe#/dl.7z",
-            "hash": "4b51df0f3dc76a243e41eda3d333fb29aa26c8ac105eaaa86d7f357290c60ce9"
+            "url": "https://qqdl.gtimg.cn/qqfile/qqntv2/9.9.38/release/35c0ae46/QQ_9.9.38_261207_arm64_01.exe#/dl.7z",
+            "hash": "706edec6f6fc113641a661ed62bcf81a3482440c65b9a032f4485fe1dc89e047"
         }
     },
     "extract_dir": "Files",
