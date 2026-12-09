@@ -1,13 +1,13 @@
 {
-    "version": "5.4.1.0",
+    "version": "5.5.0.0",
     "description": "ToDesk Windows 客户端（远程控制）",
     "homepage": "https://www.todesk.com/",
     "license": {
         "identifier": "Unknown",
         "url": "https://www.todesk.com/pricing.html"
     },
-    "url": "https://dl.todesk.com/irrigation/ToDesk_5.4.1.0.exe#/dl.7z",
-    "hash": "b1a528993466a4062efad56970f1342669318139e0d7cca8bd807a431214eef9",
+    "url": "https://dl.todesk.com/irrigation/ToDesk_5.5.0.0.exe#/dl.7z",
+    "hash": "e9a129af2351388c0e9567e0ef45c8304c7fe169e6f7f811b94a919296f96787",
     "pre_install": [
         "Expand-7ZipArchive \"$dir\\app64.7z\" \"$dir\"",
         "Remove-Item -R -Path \"$dir\\`$PLUGINSDIR\"",
