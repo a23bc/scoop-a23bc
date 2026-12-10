@@ -22,7 +22,7 @@
     ],
     "shortcuts": [
         [
-            "WorkBuddyAI.exe",
+            "versions\\5.12.4\\WorkBuddyAI-app.exe",
             "WorkBuddyAI"
         ]
     ],
@@ -32,6 +32,12 @@
         "regex": "WorkBuddy-win32-x64-user-(?<version>[\\d.]+-[\\w.]+)\\.exe"
     },
     "autoupdate": {
-        "url": "https://download.codebuddy.ai/workbuddy/saas/win32-x64-user/WorkBuddy-win32-x64-user-$version.exe"
+        "url": "https://download.codebuddy.ai/workbuddy/saas/win32-x64-user/WorkBuddy-win32-x64-user-$version.exe",
+        "shortcuts": [
+            [
+                "versions\\$majorVersion.$minorVersion.$patchVersion\\WorkBuddyAI-app.exe",
+                "WorkBuddyAI"
+            ]
+        ]
     }
 }
