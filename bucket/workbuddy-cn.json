@@ -22,7 +22,7 @@
     ],
     "shortcuts": [
         [
-            "WorkBuddy.exe",
+            "versions\\5.12.3\\WorkBuddy-app.exe",
             "WorkBuddy"
         ]
     ],
@@ -32,6 +32,12 @@
         "regex": "WorkBuddy-win32-x64-user-(?<version>[\\d.]+-[\\w.]+)\\.exe"
     },
     "autoupdate": {
-        "url": "https://download.codebuddy.cn/workbuddy/saas/win32-x64-user/WorkBuddy-win32-x64-user-$version.exe"
+        "url": "https://download.codebuddy.cn/workbuddy/saas/win32-x64-user/WorkBuddy-win32-x64-user-$version.exe",
+        "shortcuts": [
+            [
+                "versions\\$majorVersion.$minorVersion.$patchVersion\\WorkBuddy-app.exe",
+                "WorkBuddy"
+            ]
+        ]
     }
 }
