@@ -3,30 +3,17 @@
     "description": "CN Windows 多网卡聚合与网络加速工具。一键融合有线、Wi-Fi、热点等连接，实现多路径传输与智能流量调度。 EN Windows multi-NIC network accelerator. Combine Ethernet, Wi-Fi, hotspots and more for multi-path transmission and smart traffic routing.",
     "homepage": "https://hypomux.com",
     "license": "AGPL-3.0",
-    "url": "https://github.com/Hypostasis-Cat/HypoMux/releases/download/v2.8.2/HypoMux_Setup_2.8.2.exe",
-    "hash": "",
+    "url": "https://github.com/Hypostasis-Cat/HypoMux/releases/download/v2.8.2/HypoMux_Setup_2.8.2.exe#/dl.7z",
+    "hash": "11a523fa6f13194ff09cc33eb81de7808b04497e1577017924e4a98bab631b6c",
+    "extract_dir": "$PLUGINSDIR\\payload",
     "pre_install": [
-        "$installer = Get-ChildItem $dir -Filter '*.exe' | Select-Object -First 1",
-        "if ($installer) { Expand-7zipArchive $installer.FullName $dir -Removal }",
-        "",
-        "$pluginDir = Get-ChildItem $dir -Directory -Force | Where-Object { $_.Name -match 'PLUGINSDIR|_OUTDIR' } | Select-Object -First 1",
-        "if ($pluginDir) {",
-        "    $archive = Get-ChildItem $pluginDir.FullName -Filter '*.7z' -ErrorAction SilentlyContinue | Select-Object -First 1",
-        "    if ($archive) { Expand-7zipArchive $archive.FullName $dir -Removal }",
-        "}",
-        "",
-        "if (Test-Path \"$dir\\{app}\") {",
-        "    Get-ChildItem \"$dir\\{app}\" -Force | Move-Item -Destination $dir -Force",
-        "    Remove-Item \"$dir\\{app}\" -Recurse -Force",
-        "}",
-        "",
-        "Get-ChildItem $dir -Directory -Force | Where-Object { $_.Name -match '^\\$' } | Remove-Item -Recurse -Force -ErrorAction SilentlyContinue",
-        "Get-ChildItem $dir -Filter 'uninst*.exe' -Recurse -ErrorAction SilentlyContinue | Remove-Item -Force",
-        "Get-ChildItem $dir -Filter 'uninstall*.exe' -Recurse -ErrorAction SilentlyContinue | Remove-Item -Force"
+        "foreach ($file in 'hypomux.exe', 'hypomux-engine.exe', 'sing-box.exe', 'wintun.dll') {",
+        "    if (-not (Test-Path \"$dir\\$file\" -PathType Leaf)) { throw \"Missing HypoMux runtime file: $file\" }",
+        "}"
     ],
     "shortcuts": [
         [
-            "HypoMux.exe",
+            "hypomux.exe",
             "HypoMux"
         ]
     ],
@@ -34,6 +21,6 @@
         "github": "https://github.com/Hypostasis-Cat/HypoMux"
     },
     "autoupdate": {
-        "url": "https://github.com/Hypostasis-Cat/HypoMux/releases/download/v$version/HypoMux_Setup_$version.exe"
+        "url": "https://github.com/Hypostasis-Cat/HypoMux/releases/download/v$version/HypoMux_Setup_$version.exe#/dl.7z"
     }
 }
