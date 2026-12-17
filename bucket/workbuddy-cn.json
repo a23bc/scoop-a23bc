@@ -1,10 +1,10 @@
 {
-    "version": "5.13.1.46203104-61cd03a9",
+    "version": "5.13.2.46730741-396a5079",
     "description": "An AI-native desktop Agent WorkBench",
     "homepage": "https://www.workbuddy.cn/",
     "license": "Proprietary",
-    "url": "https://download.codebuddy.cn/workbuddy/saas/win32-x64-user/WorkBuddy-win32-x64-user-5.13.1.46203104-61cd03a9.exe",
-    "hash": "81de6aa9598cd65f5f3456553d17e80184ed20d0fbd8fb247dace64d967c3131",
+    "url": "https://download.codebuddy.cn/workbuddy/saas/win32-x64-user/WorkBuddy-win32-x64-user-5.13.2.46730741-396a5079.exe",
+    "hash": "b0d42262b1c6f0bdc6a87ec09c2af24e4b792c8027da1dd281064292045c110b",
     "pre_install": [
         "# 1. 解压外层 NSIS 安装包",
         "$installer = Get-ChildItem $dir -Filter '*.exe' | Select-Object -First 1",
@@ -22,7 +22,7 @@
     ],
     "shortcuts": [
         [
-            "versions\\5.13.1\\WorkBuddy-app.exe",
+            "versions\\5.13.2\\WorkBuddy-app.exe",
             "WorkBuddy"
         ]
     ],
