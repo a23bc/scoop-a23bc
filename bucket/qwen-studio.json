@@ -9,21 +9,14 @@
             "hash": "33b81b60de30f769668a016480ed69c5b7607415eb110aaa8ad18a24ba34698e"
         }
     },
-    "pre_install": [
-        "# 1. 解压外层 NSIS 安装包",
-        "$installer = Get-ChildItem $dir -Filter '*.exe' | Select-Object -First 1",
-        "if ($installer) { Expand-7zipArchive $installer.FullName $dir -Removal }",
-        "",
-        "# 2. 提取内部核心包 (如 $PLUGINSDIR/app-64.7z)",
-        "$pluginDir = Get-ChildItem $dir -Directory -Force | Where-Object { $_.Name -match 'PLUGINSDIR|_OUTDIR' } | Select-Object -First 1",
-        "if ($pluginDir) {",
-        "    $archive = Get-ChildItem $pluginDir.FullName -Filter '*.7z' | Select-Object -First 1",
-        "    if ($archive) { Expand-7zipArchive $archive.FullName $dir -Removal }",
-        "}",
-        "",
-        "# 3. 清理所有 NSIS 遗留的无用目录 (以 $ 开头的目录，如 $PLUGINSDIR, $R0, $TEMP 等)",
-        "Get-ChildItem $dir -Directory -Force | Where-Object { $_.Name -match '^\\$' } | Remove-Item -Recurse -Force"
-    ],
+    "innosetup": true,
+    "installer": {
+        "script": [
+            "# 2.0.0.0 改用 Inno Setup，入口程序以 {code_QwenEntryDestName} 打包，安装时解析为 Qwen.exe",
+            "Move-Item -LiteralPath \"$dir\\{code_QwenEntryDestName}\" -Destination \"$dir\\Qwen.exe\" -Force -ErrorAction SilentlyContinue",
+            "if (!(Test-Path \"$dir\\Qwen.exe\")) { throw 'Qwen.exe not found after Inno Setup extraction.' }"
+        ]
+    },
     "shortcuts": [
         [
             "Qwen.exe",
