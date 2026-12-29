@@ -1,12 +1,12 @@
 {
-    "version": "2.0.0.0",
+    "version": "2.0.1.1",
     "description": "Qwen Studio - The official desktop client for Qwen AI.",
     "homepage": "https://qwen.ai/",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://download.qwen.ai/windows/x64/Qwen-2.0.0.0-release-win-x64.exe",
-            "hash": "33b81b60de30f769668a016480ed69c5b7607415eb110aaa8ad18a24ba34698e"
+            "url": "https://download.qwen.ai/windows/x64/Qwen-2.0.1.1-release-win-x64.exe",
+            "hash": "b5f2b3531bf66b50e1fef327448728a2db9197ea8b81a85812086e22dea5f1de"
         }
     },
     "innosetup": true,
