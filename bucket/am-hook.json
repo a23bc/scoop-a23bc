@@ -1,0 +1,33 @@
+{
+    "version": "0.8.0",
+    "description": "Apple Music 浏览器播放工具：WebAssembly 本地解密，支持无损 ALAC、Dolby Atmos 与音乐视频",
+    "homepage": "https://github.com/itouakirai/am-hook",
+    "license": "AGPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/itouakirai/am-hook/releases/download/v0.8.0/am-hook-windows-x86_64.exe",
+            "hash": "b7f0d54e4ba9224e0c8a2ff9e72a8581d5898ad8725e350b130eb78475f00ac2"
+        }
+    },
+    "bin": [
+        [
+            "am-hook-windows-x86_64.exe",
+            "am-hook"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "am-hook-windows-x86_64.exe",
+            "am-hook"
+        ]
+    ],
+    "notes": "启动：am-hook --listen 127.0.0.1:8888，浏览器打开 http://127.0.0.1:8888/；需要本地 wrapper-lite 密钥服务器（默认 http://127.0.0.1:12340）。",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/itouakirai/am-hook/releases/download/v$version/am-hook-windows-x86_64.exe"
+            }
+        }
+    }
+}

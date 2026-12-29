@@ -29,6 +29,7 @@ scoop install hypomux
 
 | 应用名称 | 描述 | 备注 |
 | :--- | :--- | :--- |
+| am-hook | 浏览器版 Apple Music 播放工具（WebAssembly 解密，无损 / 全景声 / MV） | [itouakirai/am-hook](https://github.com/itouakirai/am-hook)<br>🔄️自动更新 |
 | bdinfo-beta | 蓝光光盘音视频参数采集工具 | [VideoHelp 官网](https://www.videohelp.com/software/BDInfo)<br>🔄️自动更新 |
 | bettergi | 原神自动化辅助工具 | [babalae/better-genshin-impact](https://github.com/babalae/better-genshin-impact)<br>🔄️自动更新 |
 | hypomux | 高性能网络加速与复用工具 | [Hypostasis-Cat/HypoMux](https://github.com/Hypostasis-Cat/HypoMux)<br>🔄️自动更新 |
