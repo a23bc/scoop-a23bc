@@ -1,12 +1,12 @@
 {
-    "version": "25.1.60.1786",
+    "version": "25.1.74.1831",
     "description": "迅雷 (Thunder) - 拥有迅雷云盘、高速下载、边下边播等功能的下载工具。",
     "homepage": "https://pc.xunlei.com/",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://down.sandai.net/thunder_pc/ThunderSetup25.1.60.1786xl.exe",
-            "hash": "37f80340df2d8f8b44e12a2c3509063174c9ba28fc655d9fe8c53e6d6aaa1313"
+            "url": "https://down.sandai.net/thunder_pc/ThunderSetup25.1.74.1831xl.exe",
+            "hash": "f6bb2194016c688e2e2be10e7a2e3ebb77e5e77cd6b93e3b70a4fc4c412bd602"
         }
     },
     "extract_dir": "",
